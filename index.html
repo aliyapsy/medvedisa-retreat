@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Женская Мистерия на берегу Медведицы — 4-6 сентября 2026</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #7A9A6D;
+      --green-dark: #5C7A4F;
+      --cream: #F7F3EE;
+      --cream-dark: #EDE5D8;
+      --sand: #D4C4A8;
+      --brown: #6B5344;
+      --text: #3D3028;
+      --text-light: #7A6B5E;
+      --white: #FFFCF8;
+      --shadow: 0 4px 24px rgba(61, 48, 40, 0.08);
+      --radius: 16px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative; min-height: 100vh; display: flex; align-items: center;
+      justify-content: center; text-align: center; color: var(--white); overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: url('optimized/hero_1.jpg') center/cover no-repeat;
+      filter: brightness(0.55); transition: filter 1.5s ease; z-index: 0;
+    }
+
+    .hero-content { position: relative; z-index: 1; padding: 40px 24px; max-width: 800px; }
+
+    .hero-tag {
+      font-size: 14px; text-transform: uppercase; letter-spacing: 5px;
+      color: var(--cream); margin-bottom: 20px; font-weight: 400; opacity: 0.9;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 7vw, 72px); font-weight: 300; line-height: 1.15;
+      margin-bottom: 16px; letter-spacing: 4px;
+    }
+
+    .hero h1 strong { font-weight: 500; color: var(--cream); }
+
+    .hero p {
+      font-size: clamp(16px, 2.5vw, 20px); opacity: 0.9; max-width: 520px;
+      margin: 0 auto 36px; font-weight: 300; letter-spacing: 1px;
+    }
+
+    .hero-date {
+      font-size: 15px; letter-spacing: 3px; text-transform: uppercase;
+      opacity: 0.8; margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-block; padding: 16px 48px; background: var(--green);
+      color: var(--white); text-decoration: none; border-radius: 40px;
+      font-size: 16px; font-weight: 500; transition: background 0.3s;
+      border: none; cursor: pointer; letter-spacing: 1px;
+    }
+
+    .btn:hover { background: var(--green-dark); }
+
+    .btn-outline {
+      background: transparent; color: var(--white); border: 1.5px solid var(--white);
+    }
+
+    .btn-outline:hover { background: var(--white); color: var(--text); }
+
+    .scroll-down {
+      position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+      z-index: 1; color: var(--white); opacity: 0.6; font-size: 12px;
+      letter-spacing: 2px; text-transform: uppercase; animation: bounce 2s infinite;
+      cursor: pointer;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ===== SECTIONS ===== */
+    section { padding: 80px 0; }
+    section:nth-child(even) { background: var(--cream); }
+
+    .section-title {
+      font-size: clamp(28px, 4vw, 38px); font-weight: 300; text-align: center;
+      margin-bottom: 12px; color: var(--text); letter-spacing: 2px;
+    }
+
+    .section-subtitle {
+      text-align: center; color: var(--text-light); font-size: 16px;
+      max-width: 600px; margin: 0 auto 48px; font-weight: 300;
+    }
+
+    /* ===== ABOUT ===== */
+    .about-section {
+      background: linear-gradient(180deg, var(--cream) 0%, #F0EBE3 100%);
+      position: relative;
+    }
+
+    .about-section::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 6px;
+      background: linear-gradient(90deg, transparent, var(--green), transparent);
+      opacity: 0.3;
+    }
+
+    .about-text {
+      max-width: 740px; margin: 0 auto 40px; font-size: 17px;
+      color: var(--text-light); text-align: center; line-height: 1.9;
+    }
+
+    .about-text em { color: var(--text); font-style: italic; }
+
+    .about-highlight {
+      background: var(--white); padding: 28px 32px; border-radius: var(--radius);
+      box-shadow: var(--shadow); max-width: 680px; margin: 32px auto;
+      border-left: 4px solid var(--green);
+      text-align: left !important;
+    }
+
+    .about-highlight p { font-size: 16px; color: var(--text-light); line-height: 1.8; }
+    .about-highlight strong { color: var(--brown); }
+
+    .about-quote {
+      max-width: 600px; margin: 36px auto 24px; padding: 24px 32px;
+      position: relative; text-align: center;
+    }
+
+    .about-quote::before {
+      content: '«'; font-size: 64px; color: var(--green); opacity: 0.2;
+      position: absolute; top: -12px; left: 0; line-height: 1;
+    }
+
+    .about-quote::after {
+      content: '»'; font-size: 64px; color: var(--green); opacity: 0.2;
+      position: absolute; bottom: -36px; right: 0; line-height: 1;
+    }
+
+    .about-quote p {
+      font-size: 20px; font-style: italic; color: var(--green-dark); line-height: 1.7;
+    }
+
+    .about-divider {
+      border: none; width: 60px; height: 2px; background: var(--sand);
+      margin: 32px auto; border-radius: 2px;
+    }
+
+    .about-text-cta {
+      font-size: 20px; color: var(--green-dark); font-weight: 400;
+      margin-top: 28px; letter-spacing: 1px;
+    }
+
+    .about-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+      margin-top: 20px;
+    }
+
+    .about-card {
+      background: var(--white); padding: 36px 24px 32px; border-radius: var(--radius);
+      text-align: center; box-shadow: var(--shadow);
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative; overflow: hidden;
+    }
+
+    .about-card::after {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: var(--green); opacity: 0; transition: opacity 0.3s;
+    }
+
+    .about-card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(61, 48, 40, 0.12); }
+    .about-card:hover::after { opacity: 1; }
+
+    .about-card .icon {
+      font-size: 40px; margin-bottom: 16px; display: block;
+    }
+
+    .about-card h3 {
+      font-size: 16px; font-weight: 500; color: var(--green-dark); margin-bottom: 8px;
+      text-transform: uppercase; letter-spacing: 1px;
+    }
+
+    .about-card p { font-size: 14px; color: var(--text-light); line-height: 1.7; }
+
+    /* ===== LIVING ===== */
+    .living-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+    }
+
+    .living-card {
+      background: var(--white); border-radius: var(--radius); overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .living-card .card-img {
+      height: 200px; background-size: cover; background-position: center;
+    }
+
+    .living-card .card-body { padding: 24px; }
+
+    .living-card .card-body h3 {
+      font-size: 18px; font-weight: 500; margin-bottom: 8px; color: var(--green-dark);
+    }
+
+    .living-card .card-body p {
+      font-size: 15px; color: var(--text-light); line-height: 1.7;
+    }
+
+    /* ===== PROGRAM DETAIL ===== */
+    .program-list {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;
+      max-width: 900px; margin: 0 auto;
+    }
+
+    .program-item {
+      background: var(--white); border-radius: var(--radius); padding: 28px 24px;
+      box-shadow: var(--shadow); text-align: center;
+    }
+
+    .program-item .icon { font-size: 32px; margin-bottom: 12px; display: block; }
+
+    .program-item h3 {
+      font-size: 17px; font-weight: 500; color: var(--green-dark); margin-bottom: 8px;
+    }
+
+    .program-item p {
+      font-size: 14px; color: var(--text-light); line-height: 1.6;
+    }
+
+    /* ===== PRICING ===== */
+    .pricing-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+      max-width: 900px; margin: 0 auto;
+    }
+
+    .pricing-card {
+      background: var(--white); border-radius: var(--radius); padding: 36px 24px;
+      text-align: center; box-shadow: var(--shadow); position: relative;
+    }
+
+    .pricing-card.featured {
+      transform: scale(1.05); border: 2px solid var(--green);
+    }
+
+    .pricing-card .badge {
+      position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+      background: var(--green); color: var(--white); padding: 6px 20px;
+      border-radius: 20px; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;
+    }
+
+    .pricing-card .price {
+      font-size: 36px; font-weight: 300; color: var(--green-dark); margin: 16px 0 8px;
+    }
+
+    .pricing-card .price span { font-size: 16px; color: var(--text-light); }
+
+    .pricing-card .desc { font-size: 14px; color: var(--text-light); margin-bottom: 20px; }
+
+    .pricing-card .note {
+      font-size: 13px; color: var(--text-light); opacity: 0.8; margin-top: 12px;
+    }
+
+    .pricing-deposit {
+      text-align: center; margin-top: 24px; font-size: 15px; color: var(--text-light);
+    }
+
+    .pricing-deposit strong { color: var(--brown); }
+
+    /* ===== IN/EXCLUDED ===== */
+    .inout-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 700px; margin: 0 auto;
+    }
+
+    .inout-card {
+      border-radius: var(--radius); padding: 32px 28px;
+    }
+
+    .inout-card.in { background: var(--white); box-shadow: var(--shadow); }
+    .inout-card.ex { background: #F7EEEE; }
+
+    .inout-card h3 {
+      font-size: 18px; font-weight: 500; margin-bottom: 16px; text-align: center;
+    }
+
+    .inout-card.in h3 { color: var(--green-dark); }
+    .inout-card.ex h3 { color: var(--brown); }
+
+    .inout-card ul { list-style: none; }
+
+    .inout-card ul li {
+      padding: 6px 0 6px 24px; position: relative; font-size: 15px; color: var(--text-light);
+    }
+
+    .inout-card.in ul li::before {
+      content: '✓'; position: absolute; left: 0; color: var(--green); font-weight: 700;
+    }
+
+    .inout-card.ex ul li::before {
+      content: '✗'; position: absolute; left: 0; color: #C08080;
+    }
+
+    /* ===== LEADERS ===== */
+    .leaders-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px;
+    }
+
+    .leader-card {
+      background: var(--white); border-radius: var(--radius); padding: 28px 20px;
+      text-align: center; box-shadow: var(--shadow);
+    }
+
+    .leader-card .avatar {
+      width: 100px; height: 100px; border-radius: 50%; overflow: hidden;
+      margin: 0 auto 16px; background: var(--cream-dark);
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .leader-card .avatar img {
+      width: 100%; height: 100%; object-fit: cover;
+    }
+
+    .leader-card .avatar .placeholder {
+      font-size: 36px; color: var(--green);
+    }
+
+    .leader-card h3 { font-size: 17px; font-weight: 500; margin-bottom: 4px; }
+
+    .leader-card .role {
+      font-size: 13px; color: var(--green); text-transform: uppercase;
+      letter-spacing: 1px; margin-bottom: 8px;
+    }
+
+    .leader-card p { font-size: 14px; color: var(--text-light); }
+
+    /* ===== HOW TO GET ===== */
+    .how-to-box {
+      background: var(--white); border-radius: var(--radius); padding: 36px;
+      max-width: 700px; margin: 0 auto; box-shadow: var(--shadow);
+    }
+
+    .how-to-box p {
+      font-size: 16px; color: var(--text-light); margin-bottom: 16px; line-height: 1.7;
+    }
+
+    .how-to-box p:last-child { margin-bottom: 0; }
+
+    .how-to-box strong { color: var(--text); }
+
+    .how-to-box .highlight {
+      background: var(--cream); padding: 16px 20px; border-radius: 12px;
+      font-size: 15px;
+    }
+
+    /* ===== GALLERY ===== */
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+    }
+
+    .gallery-grid img {
+      width: 100%; height: 260px; object-fit: cover; border-radius: 10px;
+      cursor: pointer; transition: transform 0.3s, opacity 0.3s;
+    }
+
+    .gallery-grid img:hover { transform: scale(1.03); opacity: 0.9; }
+
+    .lightbox {
+      display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9);
+      z-index: 1000; align-items: center; justify-content: center; cursor: pointer;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img { max-width: 90vw; max-height: 90vh; border-radius: 8px; }
+
+    /* ===== CTA ===== */
+    .cta-section { text-align: center; padding: 80px 0; }
+
+    .cta-section h2 { font-size: 32px; font-weight: 300; margin-bottom: 12px; }
+
+    .cta-section p { font-size: 16px; color: var(--text-light); margin-bottom: 32px; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center; padding: 32px 0; color: var(--text-light);
+      font-size: 13px; border-top: 1px solid var(--cream-dark);
+    }
+
+    /* ===== FADE-IN ===== */
+    .fade-in {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .living-grid { grid-template-columns: 1fr; }
+      .program-list { grid-template-columns: 1fr; }
+      .pricing-grid { grid-template-columns: 1fr; max-width: 400px; }
+      .pricing-card.featured { transform: none; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .inout-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 48px 0; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .gallery-grid img { height: 200px; }
+      .hero { min-height: 80vh; }
+      .pricing-grid { max-width: 320px; }
+    }
+
+    @media (max-width: 768px) {
+      .leaders-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .leaders-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="top">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Женская Мистерия</div>
+      <h1>На берегу Медведицы</h1>
+      <p>Пространство для отдыха, творчества и волшебства</p>
+      <div class="hero-date">4–6 сентября 2026</div>
+      <a href="#pricing" class="btn">Участвовать</a>
+    </div>
+    <div class="scroll-down" onclick="document.getElementById('about').scrollIntoView()">Листай ниже</div>
+  </header>
+
+  <!-- ===== ЗАЧЕМ МЫ СОБЕРЁМСЯ ВМЕСТЕ ===== -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2 class="section-title">Зачем мы соберёмся вместе</h2>
+
+      <div class="about-text">
+        <p>Посреди русского поля на окраине настоящего леса в большом тёплом доме мы соберёмся в общий круг. Ты окунёшься в тёплый чан после жаркой бани и прохладной реки.</p>
+        <p style="margin-top: 20px;">А дальше мы будем танцевать с разными стихиями: с утренним туманом; с провожающими лето травами; с ароматами эфирных масел; с русской речкой и банным паром.</p>
+        <p style="margin-top: 20px;">Каждая участница будет собирать <strong>артефакт</strong> — свой внутренний духовный скелет. Это будет твой источник вдохновения и портрет твоей неповторимой души.</p>
+      </div>
+
+      <hr class="about-divider">
+
+      <div class="about-highlight">
+        <p>В течение жизни мы часто теряем свои части: в отношениях, драматических историях, незавершённых ситуациях. Мы теряем свою способность быть <em>слабой, уязвимой, тонкой</em>. Мы теряем свою силу или добровольно отдаём её кому-то или чему-то. Мы отрезаем от себя кусочки осознанно или неосознанно.</p>
+      </div>
+
+      <div class="about-quote">
+        <p><strong>Каждая женщина нуждается в месте, где она может восстановить свои части, посмотреть честно на себя, вернуться в свой центр.</strong></p>
+      </div>
+
+      <hr class="about-divider">
+
+      <div class="about-text">
+        <p class="about-text-cta">Наш ретрит именно об этом!</p>
+        <p style="margin-top: 12px;">Пространство настоящего контакта с собой и своей духовной силой, возвращение своей энергии на всех уровнях.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <span class="icon">🧘</span>
+          <h3>Телесный</h3>
+          <p>Йога, растяжка, танцы — через тело возвращаемся к себе</p>
+        </div>
+        <div class="about-card">
+          <span class="icon">🌿</span>
+          <h3>Психологический</h3>
+          <p>Групповая работа, арт-терапия, практики осознанности</p>
+        </div>
+        <div class="about-card">
+          <span class="icon">🎨</span>
+          <h3>Творческий</h3>
+          <p>Мастер-классы, чай-церемонии, вечерние посиделки у костра</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ПРОЖИВАНИЕ ===== -->
+  <section id="living">
+    <div class="container">
+      <h2 class="section-title">Проживание</h2>
+      <p class="section-subtitle">Ретритный центр «Медведица Шанти» в Тверской области</p>
+      <div class="living-grid">
+        <div class="living-card">
+          <div class="card-img" style="background-image: url('optimized/gallery_1.jpg');"></div>
+          <div class="card-body">
+            <h3>Деревянные дома</h3>
+            <p>Комнаты на двоих или троих с санузлом. Все удобства в доме. Уютная атмосфера в окружении леса и поля.</p>
+          </div>
+        </div>
+        <div class="living-card">
+          <div class="card-img" style="background-image: url('optimized/hero_2.jpg');"></div>
+          <div class="card-body">
+            <h3>Баня на берегу реки</h3>
+            <p>Настоящая русская баня с тёплой купелью, которую приготовят специально для нас в день заезда. Река Медведица — рядом.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 24px;">
+        <div class="schedule-block" style="background: var(--white); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); max-width: 700px; margin: 0 auto; text-align: left;">
+          <p style="font-size: 15px; color: var(--text-light); margin-bottom: 12px;">📍 Ретритный центр находится в <strong>200 км от Москвы</strong> в Тверской области.</p>
+          <p style="font-size: 15px; color: var(--text-light); margin-bottom: 12px;">🌲 Много локаций для прогулок, медитаций и уединения.</p>
+          <p style="font-size: 15px; color: var(--text-light);">🧘 Для практик на территории оборудовано несколько просторных площадок.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ПИТАНИЕ ===== -->
+  <section id="food">
+    <div class="container">
+      <h2 class="section-title">Питание</h2>
+      <p class="section-subtitle">Вкусно, сытно и с душой</p>
+      <div style="background: var(--white); border-radius: var(--radius); padding: 36px; box-shadow: var(--shadow); max-width: 700px; margin: 0 auto; text-align: center;">
+        <span style="font-size: 48px; display: block; margin-bottom: 16px;">🥗</span>
+        <p style="font-size: 17px; color: var(--text-light); line-height: 1.8;">
+          <strong>Вегетарианское трёхразовое питание</strong> в уютном ресторане.
+          Особые рецепты от шеф-повара — каждый день новые блюда.
+        </p>
+        <p style="font-size: 17px; color: var(--green-dark); margin-top: 12px; font-weight: 500;">Будет красиво и вкусно!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ПРОГРАММА ===== -->
+  <section id="program">
+    <div class="container">
+      <h2 class="section-title">Программа</h2>
+      <p class="section-subtitle">Практики, которые мягко возвращают в контакт с собой</p>
+
+      <div class="program-list">
+        <div class="program-item">
+          <span class="icon">🔥</span>
+          <h3>Банная мистерия</h3>
+          <p>На берегу реки с тёплым чаном. Телесная практика в парной и купель под открытым небом.</p>
+        </div>
+        <div class="program-item">
+          <span class="icon">🐾</span>
+          <h3>Внутренние джунгли</h3>
+          <p>Медитативно-двигательная встреча с бессознательным через образы животных.</p>
+        </div>
+        <div class="program-item">
+          <span class="icon">🌸</span>
+          <h3>Создание ресурсного аромата</h3>
+          <p>Мастер-класс от опытного арома-мастера. Каждая создаст свой уникальный парфюм.</p>
+        </div>
+        <div class="program-item">
+          <span class="icon">🎨</span>
+          <h3>Арт-терапия</h3>
+          <p>Творческая мастерская: работа с красками, образами, символами. Без опыта рисования.</p>
+        </div>
+        <div class="program-item">
+          <span class="icon">💃</span>
+          <h3>Танце-двигательная терапия</h3>
+          <p>Танец как способ высвободить чувства, встретиться с собой и прожить тело в движении.</p>
+        </div>
+        <div class="program-item">
+          <span class="icon">✨</span>
+          <h3>Спонтанные практики</h3>
+          <p>То, что родится прямо на месте — из энергии группы, погоды, момента. Самые живые моменты.</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin: 36px auto 0; max-width: 600px; padding: 28px 24px; background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow);">
+        <p style="font-size: 17px; color: var(--text-light); line-height: 1.8; font-style: italic;">
+          «Каждая участница будет собирать артефакт — свой внутренний духовный скелет. Это будет твой источник вдохновения и портрет твоей неповторимой души.»
+        </p>
+      </div>
+
+      <div style="text-align: center; margin-top: 32px;">
+        <div class="schedule-block" style="background: var(--white); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); max-width: 700px; margin: 0 auto;">
+          <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 16px; color: var(--green-dark);">Расписание по дням</h3>
+          <ul style="list-style: none;">
+            <li style="padding: 8px 0 8px 24px; position: relative; font-size: 15px; color: var(--text-light); border-bottom: 1px solid var(--cream);">
+              <span style="position: absolute; left: 0; color: var(--green);">•</span>
+              <strong>4 сентября (пятница)</strong> — заезд с 18:00, вечернее знакомство, банная мистерия, костёр
+            </li>
+            <li style="padding: 8px 0 8px 24px; position: relative; font-size: 15px; color: var(--text-light); border-bottom: 1px solid var(--cream);">
+              <span style="position: absolute; left: 0; color: var(--green);">•</span>
+              <strong>5 сентября (суббота)</strong> — полный день практик: телесная практика, арт-терапия, психологическая группа, чай-церемония, вечерняя программа
+            </li>
+            <li style="padding: 8px 0 8px 24px; position: relative; font-size: 15px; color: var(--text-light);">
+              <span style="position: absolute; left: 0; color: var(--green);">•</span>
+              <strong>6 сентября (воскресенье)</strong> — заключительные практики, выезд до 16:00
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ВЕДУЩИЕ ===== -->
+  <section id="leaders">
+    <div class="container">
+      <h2 class="section-title">Ведущие</h2>
+      <p class="section-subtitle">Команда профессионалов, которые создают пространство</p>
+      <div class="leaders-grid">
+        <div class="leader-card">
+          <div class="avatar">
+            <img src="Марина.jpg" alt="Марина Лиярова">
+          </div>
+          <h3>Марина Лиярова</h3>
+          <div class="role">Танце-двигательный терапевт</div>
+          <p>Создатель авторских путешествий, основатель творческих и общественных проектов.</p>
+        </div>
+        <div class="leader-card">
+          <div class="avatar">
+            <img src="Аня.jpg" alt="Анна Дерикот">
+          </div>
+          <h3>Анна Дерикот</h3>
+          <div class="role">Психолог, художник</div>
+          <p>Йога-терапевт, арт-терапевт, ведущая творческих практик.</p>
+        </div>
+        <div class="leader-card">
+          <div class="avatar">
+            <img src="Алия.JPG" alt="Алия Воробьёва">
+          </div>
+          <h3>Алия Воробьёва</h3>
+          <div class="role">Танцевальный терапевт</div>
+          <p>Психолог, ведущая женских программ, гештальт и телесный терапевт.</p>
+        </div>
+        <div class="leader-card">
+          <div class="avatar">
+            <span class="placeholder">🌸</span>
+          </div>
+          <h3>Евгения Гриневская-Шестак</h3>
+          <div class="role">Арома-мастер</div>
+          <p>Ведущая трансформационных игр, парфюмер-гедонист.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== СТОИМОСТЬ ===== -->
+  <section id="pricing">
+    <div class="container">
+      <h2 class="section-title">Финансовые условия</h2>
+      <p class="section-subtitle">Количество мест ограничено. Бронирование фиксирует стоимость.</p>
+      <div class="pricing-grid">
+        <div class="pricing-card featured">
+          <div class="badge">Ранняя цена</div>
+          <div class="price">25 000 ₽</div>
+          <div class="desc">при оплате <strong>до 1 июля</strong></div>
+          <a href="#contact" class="btn">Выбрать</a>
+        </div>
+        <div class="pricing-card">
+          <div class="price">27 000 ₽</div>
+          <div class="desc">при оплате <strong>до 1 августа</strong></div>
+          <a href="#contact" class="btn btn-outline" style="color: var(--green-dark); border-color: var(--green);">Выбрать</a>
+        </div>
+        <div class="pricing-card">
+          <div class="price">30 000 ₽</div>
+          <div class="desc">при оплате <strong>до 3 сентября</strong></div>
+          <a href="#contact" class="btn btn-outline" style="color: var(--green-dark); border-color: var(--green);">Выбрать</a>
+        </div>
+      </div>
+      <p class="pricing-deposit"><strong>Бронирование места — 5 000 ₽</strong> (невозвратная сумма, фиксирует стоимость)</p>
+    </div>
+  </section>
+
+  <!-- ===== ЧТО ВХОДИТ / НЕ ВХОДИТ ===== -->
+  <section id="included">
+    <div class="container">
+      <h2 class="section-title">Что входит в стоимость</h2>
+      <p class="section-subtitle">Всё включено — приезжайте с собой и хорошим настроением</p>
+      <div class="inout-grid">
+        <div class="inout-card in">
+          <h3>✓ Входит</h3>
+          <ul>
+            <li>Проживание в номере вдвоём</li>
+            <li>Питание на всё время программы</li>
+            <li>Все практики с материалами</li>
+            <li>Банная мистерия в первый вечер</li>
+          </ul>
+        </div>
+        <div class="inout-card ex">
+          <h3>✗ Не входит</h3>
+          <ul>
+            <li>Дорога до места и обратно</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== КАК ДОБРАТЬСЯ ===== -->
+  <section id="how-to-get">
+    <div class="container">
+      <h2 class="section-title">Как добраться</h2>
+      <p class="section-subtitle">Ретритный центр находится в 200 км от Москвы</p>
+      <div class="how-to-box">
+        <p><strong>Заранее</strong> мы соберёмся в общий чат, где можно будет найти попутчиков и скоординироваться.</p>
+        <p>Добираемся <strong>на машинах</strong> — ретритный центр находится в 200 км от Москвы в Тверской области.</p>
+        <p>О возможности <strong>общего трансфера</strong> мы договоримся и рассаживаемся по машинам.</p>
+        <div class="highlight" style="margin-top: 20px;">
+          <p style="margin-bottom: 0;">📍 <strong>Точный адрес</strong> и координаты будут отправлены после бронирования.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ГАЛЕРЕЯ ===== -->
+  <section id="gallery">
+    <div class="container">
+      <h2 class="section-title">Галерея</h2>
+      <p class="section-subtitle">Посмотрите на место, где будет проходить ретрит</p>
+      <div class="gallery-grid">
+        <img src="optimized/hero_2.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+        <img src="optimized/hero_3.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+        <img src="optimized/gallery_1.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+        <img src="optimized/gallery_2.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+        <img src="optimized/gallery_3.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+        <img src="optimized/gallery_4.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+        <img src="optimized/photo_5285394107901615336_y.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+        <img src="optimized/photo_5285394107901615337_y.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+        <img src="optimized/photo_5285394107901615338_y.jpg" alt="Фото ретрита" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <!-- ===== CTA / ЗАПИСЬ ===== -->
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <h2>Хочешь к нам?</h2>
+      <p>Мест осталось совсем немного. Напиши — расскажем всё подробнее.</p>
+      <a href="#" class="btn" onclick="showContact(); return false;">Записаться на ретрит</a>
+      <div id="contactInfo" style="margin-top: 20px;"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <p>Женский ретрит «Медведица» © 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hero background rotation
+    var heroImages = [
+      'optimized/hero_1.jpg',
+      'optimized/hero_2.jpg',
+      'optimized/hero_3.jpg',
+      'optimized/hero_4.jpg'
+    ];
+    var heroIdx = 0;
+    var heroBg = document.getElementById('heroBg');
+
+    setInterval(function() {
+      heroIdx = (heroIdx + 1) % heroImages.length;
+      heroBg.style.opacity = '0';
+      setTimeout(function() {
+        heroBg.style.backgroundImage = 'url(' + heroImages[heroIdx] + ')';
+        heroBg.style.opacity = '1';
+      }, 800);
+    }, 6000);
+
+    // Lightbox
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    // Show contact info
+    function showContact() {
+      var div = document.getElementById('contactInfo');
+      if (div.innerHTML) {
+        div.innerHTML = '';
+        return;
+      }
+      div.innerHTML = '<div style="background: var(--cream); padding: 24px; border-radius: 12px; max-width: 400px; margin: 0 auto;">' +
+        '<p style="font-size: 15px; margin-bottom: 8px;">📩 Напишите в Telegram, Instagram или позвоните:</p>' +
+        '<p style="font-size: 18px; font-weight: 500; color: var(--green-dark);">@aliya_psybody</p>' +
+        '<p style="font-size: 18px; font-weight: 500; color: var(--green-dark); margin-top: 8px;"><a href="tel:+89264239074" style="color: var(--green-dark); text-decoration: none;">8 (926) 423-90-74</a></p>' +
+        '<p style="font-size: 13px; margin-top: 12px; color: var(--text-light);">Я отвечу на все вопросы и пришлю детали 🤍</p>' +
+        '</div>';
+    }
+
+    // Fade-in on scroll
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll(
+      '.section-title, .section-subtitle, .about-card, .program-item, .pricing-card, ' +
+      '.leader-card, .inout-card, .how-to-box, .gallery-grid img, .schedule-block, ' +
+      '.about-text, .living-card, #food .container > div'
+    ).forEach(function(el) {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
